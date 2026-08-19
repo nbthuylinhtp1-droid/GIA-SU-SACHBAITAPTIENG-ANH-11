@@ -1,0 +1,202 @@
+import { UnitInfo } from "../types";
+
+export const UNITS_DATA: UnitInfo[] = [
+  {
+    id: "all",
+    unitNumber: "ALL",
+    title: "Tất cả các bài (Tổng hợp toàn bộ 10 Unit & 4 Bài Test)",
+    vietnameseTitle: "Toàn bộ chương trình Sách Bài Tập Tiếng Anh 11",
+    grammarFocus: ["Tổng hợp toàn bộ ngữ pháp Tiếng Anh 11 Global Success"],
+    vocabFocus: ["Toàn bộ từ vựng 10 chủ điểm trọng tâm"],
+    pronunciationFocus: "Tổng hợp phát âm, ngữ điệu, nuốt âm, nối âm, âm mạnh/yếu",
+  },
+  {
+    id: "unit-1",
+    unitNumber: 1,
+    title: "Unit 1: A Long and Healthy Life",
+    vietnameseTitle: "Sống lâu và Khỏe mạnh",
+    grammarFocus: [
+      "Thì Quá khứ đơn (Past Simple) vs. Hiện tại hoàn thành (Present Perfect)",
+      "Trạng từ thời gian đi kèm: already, yet, since, for, ago, last...",
+    ],
+    vocabFocus: [
+      "bacteria, disease, tuberculosis, viruses, muscles, strength, fitness, antibiotics",
+      "life expectancy, cut down on, balanced diet, nutrients, examine",
+    ],
+    pronunciationFocus: "Dạng yếu / mạnh của trợ động từ (Weak & Strong forms of auxiliary verbs: do, does, can, has)",
+  },
+  {
+    id: "unit-2",
+    unitNumber: 2,
+    title: "Unit 2: The Generation Gap",
+    vietnameseTitle: "Khoảng cách Thế hệ",
+    grammarFocus: [
+      "Động từ khuyết thiếu (Modal Verbs): must, mustn't (cấm đoán)",
+      "have to, don't have to (không bắt buộc)",
+      "should, shouldn't (khuyên nhủ)",
+    ],
+    vocabFocus: [
+      "generation gap, digital native, extended family, nuclear family, conflict",
+      "follow in one's footsteps, traditional views, bridge the gap, screen time",
+    ],
+    pronunciationFocus: "Dạng rút gọn (Contractions: She's, There's, I'd, We'd)",
+  },
+  {
+    id: "unit-3",
+    unitNumber: 3,
+    title: "Unit 3: Cities of the Future",
+    vietnameseTitle: "Các Thành phố của Tương lai",
+    grammarFocus: [
+      "Động từ trạng thái ở thì tiếp diễn (Stative verbs in continuous forms)",
+      "Động từ nối (Linking verbs: seem, sound, look, taste, smell, become, feel) + Adjective",
+    ],
+    vocabFocus: [
+      "smart cities, green spaces, roof garden, high-rise buildings, pedestrian zones",
+      "traffic jams, infrastructure, liveable, sensors, carbon footprint",
+    ],
+    pronunciationFocus: "Nối âm giữa phụ âm và nguyên âm (Linking consonant to vowel sounds)",
+  },
+  {
+    id: "test-1",
+    unitNumber: "TEST 1",
+    isTest: true,
+    title: "Test Yourself 1 (Units 1 - 3)",
+    vietnameseTitle: "Đề kiểm tra đánh giá định kỳ 1 (Units 1, 2, 3)",
+    grammarFocus: ["Quá khứ đơn / Hiện tại hoàn thành", "Modal verbs", "Linking verbs & Stative verbs"],
+    vocabFocus: ["Sức khỏe, Khoảng cách thế hệ, Đô thị tương lai"],
+    pronunciationFocus: "Âm mạnh/yếu, dạng rút gọn, nối âm phụ âm - nguyên âm",
+  },
+  {
+    id: "unit-4",
+    unitNumber: 4,
+    title: "Unit 4: ASEAN and Viet Nam",
+    vietnameseTitle: "ASEAN và Việt Nam",
+    grammarFocus: [
+      "Danh động từ (Gerunds: V-ing) làm chủ ngữ, tân ngữ sau giới từ/động từ",
+      "Động từ nguyên mẫu có to (To-infinitives)",
+    ],
+    vocabFocus: [
+      "cultural exchange, eye-opening, leadership skills, contribution, volunteer",
+      "ASEAN Youth, diversity, community, represent, member countries",
+    ],
+    pronunciationFocus: "Hiện tượng nuốt âm (Elision in natural speech)",
+  },
+  {
+    id: "unit-5",
+    unitNumber: 5,
+    title: "Unit 5: Global Warming",
+    vietnameseTitle: "Sự nóng lên Toàn cầu",
+    grammarFocus: [
+      "Mệnh đề phân từ hiện tại (Present participle clauses: V-ing)",
+      "Mệnh đề phân từ quá khứ (Past participle clauses: V3/ed) rút gọn mệnh đề trạng ngữ",
+    ],
+    vocabFocus: [
+      "heat-trapping gases, greenhouse effect, carbon footprint, deforestation",
+      "methane emissions, fossil fuels, renewable energy, bioenergy, wave energy",
+    ],
+    pronunciationFocus: "Trọng âm câu và nhịp điệu nói tự nhiên (Sentence stress and natural rhythm)",
+  },
+  {
+    id: "test-2",
+    unitNumber: "TEST 2",
+    isTest: true,
+    title: "Test Yourself 2 (Units 4 - 5)",
+    vietnameseTitle: "Đề kiểm tra đánh giá định kỳ 2 (Units 4, 5)",
+    grammarFocus: ["Gerunds & To-infinitives", "Present & Past Participle clauses"],
+    vocabFocus: ["Hội nhập ASEAN, Biến đổi khí hậu & Năng lượng xanh"],
+    pronunciationFocus: "Nuốt âm (Elision), Trọng âm câu (Sentence stress)",
+  },
+  {
+    id: "unit-6",
+    unitNumber: 6,
+    title: "Unit 6: Preserving Our Heritage",
+    vietnameseTitle: "Bảo tồn Di sản của Chúng ta",
+    grammarFocus: [
+      "Rút gọn mệnh đề quan hệ bằng To-infinitive clauses (sau the first, the last, the only, the superlative)",
+    ],
+    vocabFocus: [
+      "cultural heritage, natural heritage, mixed heritage, folk culture, crowdfunding",
+      "restore, preserve, historic monuments, landscape, Quan ho singing, Hoi An",
+    ],
+    pronunciationFocus: "Ngữ điệu xuống và ngữ điệu ngang - lên (Falling & Level-rising intonation)",
+  },
+  {
+    id: "unit-7",
+    unitNumber: 7,
+    title: "Unit 7: Education Options for School-Leavers",
+    vietnameseTitle: "Lựa chọn Giáo dục sau tốt nghiệp THPT",
+    grammarFocus: [
+      "Phân từ hoàn thành (Perfect participle clauses: Having + V3/ed)",
+      "Danh động từ hoàn thành (Perfect gerunds: Having + V3/ed)",
+    ],
+    vocabFocus: [
+      "vocational school, academic education, apprenticeship, qualification",
+      "school-leaver, higher education, formal education, career development",
+    ],
+    pronunciationFocus: "Ngữ điệu trong câu hỏi (Intonation in Wh-questions & Yes/No questions)",
+  },
+  {
+    id: "unit-8",
+    unitNumber: 8,
+    title: "Unit 8: Becoming Independent",
+    vietnameseTitle: "Rèn luyện Tính Tự lập",
+    grammarFocus: [
+      "Câu chẻ nhấn mạnh (Cleft sentences: It is / It was + Focus element + that / who...)",
+    ],
+    vocabFocus: [
+      "time-management, self-motivated, decision-making skills, bank account",
+      "pocket money, responsibility, independent living, budgeting",
+    ],
+    pronunciationFocus: "Ngữ điệu xuống - lên thể hiện ngập ngừng, chưa chắc chắn (Fall-rise intonation)",
+  },
+  {
+    id: "test-3",
+    unitNumber: "TEST 3",
+    isTest: true,
+    title: "Test Yourself 3 (Units 6 - 8)",
+    vietnameseTitle: "Đề kiểm tra đánh giá định kỳ 3 (Units 6, 7, 8)",
+    grammarFocus: ["To-infinitive clauses", "Perfect participles & Perfect gerunds", "Cleft sentences"],
+    vocabFocus: ["Di sản văn hóa, Hướng nghiệp & Tự lập"],
+    pronunciationFocus: "Ngữ điệu câu hỏi, Ngữ điệu xuống - lên (Fall-rise)",
+  },
+  {
+    id: "unit-9",
+    unitNumber: 9,
+    title: "Unit 9: Social Issues",
+    vietnameseTitle: "Các Vấn đề Xã hội",
+    grammarFocus: [
+      "Liên từ & Từ nối chỉ nguyên nhân, kết quả, nhượng bộ, tương phản",
+      "Although / In spite of / Despite; Because / Because of; However / In contrast / Therefore / As a result",
+    ],
+    vocabFocus: [
+      "cyberbullying, body shaming, peer pressure, overpopulation, poverty, crime",
+      "mental health, awareness campaign, stand up to bullies, substance abuse",
+    ],
+    pronunciationFocus: "Ngữ điệu trong câu hỏi lựa chọn (Intonation in alternative questions)",
+  },
+  {
+    id: "unit-10",
+    unitNumber: 10,
+    title: "Unit 10: The Ecosystem",
+    vietnameseTitle: "Hệ sinh thái",
+    grammarFocus: [
+      "Danh từ ghép (Compound nouns: noun + noun, adj + noun, verb-ing + noun)",
+      "Quy tắc viết và sử dụng danh từ ghép trong ngữ cảnh",
+    ],
+    vocabFocus: [
+      "fauna, flora, biodiversity, habitat, food chain, herbivores, carnivores",
+      "endangered species, nature reserve, tropical forest, balance of nature",
+    ],
+    pronunciationFocus: "Ngữ điệu trong câu hỏi đuôi (Intonation in question tags: rising vs. falling)",
+  },
+  {
+    id: "test-4",
+    unitNumber: "TEST 4",
+    isTest: true,
+    title: "Test Yourself 4 (Units 9 - 10)",
+    vietnameseTitle: "Đề kiểm tra đánh giá định kỳ 4 (Units 9, 10)",
+    grammarFocus: ["Linking words & Conjunctions (Although, Because of, However...)", "Compound nouns"],
+    vocabFocus: ["Vấn đề xã hội, Hệ sinh thái & Đa dạng sinh học"],
+    pronunciationFocus: "Ngữ điệu câu hỏi lựa chọn & Câu hỏi đuôi (Tag questions)",
+  },
+];

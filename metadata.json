@@ -1,0 +1,6 @@
+{
+  "name": "Gia Sư Sách Bài Tập Tiếng Anh 11",
+  "description": "Ứng dụng gia sư và ôn tập Sách Bài Tập Tiếng Anh 11 Global Success - Tác giả ThS. NGƯT Nguyễn Bùi Thùy Linh",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
